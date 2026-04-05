@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>Signup Page</title>
+
+  <script id="mcjs">
+!function(c,h,i,m,p){
+  m=c.createElement(h),
+  p=c.getElementsByTagName(h)[0],
+  m.async=1,
+  m.src=i,
+  p.parentNode.insertBefore(m,p)
+}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/9084856dc11c01c6a146c8365/fa4ce0fa061ec5a3e57652928.js");
+  </script>
+
+</head>
+
+<body>
+
+<h1>Stay Updated</h1>
+<p>Sign up for updates.</p>
+
+</body>
+</html>
